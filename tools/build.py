@@ -231,7 +231,7 @@ def gallery_for(url, hero_src):
     items = GAL_ASSIGNED.get(url, [])
     if len(items) < 2: return ""
     figs = "".join(
-        f'<figure><a href="{esc(r[3])}" target="_blank" rel="noopener"><img src="{esc(r[2])}" alt="{esc((r[1] + "見た" if r[1] else "") + "艦の写真")}" loading="lazy" decoding="async"></a>'
+        f'<figure><a href="{esc(r[3])}" target="_blank" rel="noopener"><img src="{esc(r[2])}" alt="{esc((r[1] + "見た" if r[1] else "") + "車両の写真")}" loading="lazy" decoding="async"></a>'
         f'<figcaption>{"<b>" + esc(r[1]) + "</b> " if r[1] else ""}{esc(r[4][:60])} / '
         f'{"<a href=" + chr(34) + esc(r[6]) + chr(34) + " target=_blank rel=" + chr(34) + "noopener license" + chr(34) + ">" + esc(r[5]) + "</a>" if r[6] else esc(r[5])}</figcaption></figure>'
         for r in items[:12])
