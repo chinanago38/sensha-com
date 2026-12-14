@@ -7,6 +7,8 @@ import glob, html, os, re, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMAIN = "https://xn--iour70h.com"
 CSS_VER = "20261129a"
+# GA4（このサイトの登録・2026-12-14 台帳237）
+GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-TXBRQ7VXXD"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TXBRQ7VXXD');</script>"""
 AD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1061443138303693" crossorigin="anonymous"></script>'
 NAV = [("駐屯地祭", "/miru/kinengyoji/"), ("見られる場所", "/miru/"), ("陸自の戦車", "/rikuji/"), ("旧日本軍", "/kyugun/"), ("世界の戦車", "/sekai/"), ("戦車戦", "/senshasen/")]
 SECTION_NAME = {"miru": ("見られる場所", "/miru/"), "rikuji": ("陸自の戦車", "/rikuji/"), "kyugun": ("旧日本軍の戦車", "/kyugun/"), "sekai": ("世界の戦車", "/sekai/"), "senshasen": ("戦車戦", "/senshasen/"), "chutonchi": ("駐屯地ガイド", "/chutonchi/")}
@@ -445,6 +447,7 @@ def render(url, title, desc, body):
 <meta property="og:url" content="{DOMAIN}{url}">
 <link rel="stylesheet" href="/assets/style.css?v={CSS_VER}">
 {AD}
+{GA}
 </head>
 <body>
 <header class="site"><div class="wrap">
