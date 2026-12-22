@@ -305,6 +305,7 @@ def next_events():
     ld = [{"@context": "https://schema.org", "@type": "Event", "name": f"{n} 記念行事（駐屯地祭）", "startDate": d,
            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
            "location": {"@type": "Place", "name": n, "address": {"@type": "PostalAddress", "addressRegion": pref, "addressCountry": "JP"}},
+           "description": f"{d[:4]}年{dt}に{pref}の{n}で開かれる記念行事（駐屯地祭）。",
            "organizer": {"@type": "Organization", "name": "陸上自衛隊", "url": "https://www.mod.go.jp/gsdf/"}, "url": u}
           for d, dt, n, pref, unit, veh, u in (up[:3])]
     import json
